@@ -1,136 +1,116 @@
 <!--
-  ████████████████████████████████████████████████████
-  ██   ZaidBuilds — GitHub Profile README            ██
-  ██   Style: Terminal / Hacker Aesthetic ⚡          ██
-  ████████████████████████████████████████████████████
+  ████████████████████████████████████████████████████████
+  ██   ZaidBuilds — GitHub Profile README               ██
+  ██   Style: Terminal / Hacker Aesthetic ⚡              ██
+  ████████████████████████████████████████████████████████
 -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=700&lines=ZaidBuilds+%7C+zsh+--+whoami;Mohd+Zaid+%7C+AI+Engineer+%F0%9F%A4%96;Vibe+Coder+%7C+AI+Solutionist+%E2%9A%A1;Building+autonomous+AI+bots+%F0%9F%9A%80;Vibe+coding+my+way+to+the+top+%F0%9F%94%A5" alt="Typing SVG" />
+```
+########************#######**************#######***#####
+################**#################*****################
+################*##%%%%%%%%%%%%%%%%#***#################
+**************####%%#*+=---=++++*#%%###*****************
+##############%%%%#=-:::::::::::::=%%%##################
+#############%%%*-::::..:::........-%@%#################
+********####%%%=::::::--------::....:+#%##******#######*
+******#####%%%%-::::=+****++++==::....#%#******######***
+*****########%%+:::=+*******++==-:...=%%#****######*****
+***##########%%%-:=++==++*++=-----..=@%##**#######******
+*#######***###%%#-+++==++*+=======--%@%#########********
+#############%%%#+*****++++=+**+++==*@%#################
+#############%%%%*+****++++==+**+=-=%@##%###############
+*************###%%*+*+=====-===+=-+%@%###***************
+#################%%*+++++======+--@@%###################
+##################%@*=++++=++==---%@%%##%%##############
+********#######**##%#=====-----===+%@%%%######**#######*
+*******######****##%#+++++====+++==#%%@%%%###**######***
+*****######*****####++*****+++++++###*##%%%%########****
+***#######**########*++********+*####*#############*****
+*####################*++********######################**
+###############%%######*******########%#####%%##########
+```
+
+<a href="https://zaidbuilds.netlify.app">zaidbuilds.netlify.app</a> · <a href="https://instagram.com/zaid_builds">instagram</a> · <a href="https://linkedin.com/in/zaidbuilds">linkedin</a> · <a href="mailto:collab.zaidbuilds@gmail.com">email</a>
 
 </div>
 
-<br/>
+---
 
-```
-████████████████████████████████████████████████████████████████████
-█                                                                  █
-█    ███████╗ █████╗ ██╗██████╗     ██████╗ ██╗   ██╗            █
-█         ██║██╔══██╗██║██╔══██╗    ██╔══██╗╚██╗ ██╔╝            █
-█     █████╔╝███████║██║██║  ██║    ██████╔╝ ╚████╔╝             █
-█    ██╔═══╝ ██╔══██║██║██║  ██║    ██╔══██╗  ╚██╔╝              █
-█    ███████╗██║  ██║██║██████╔╝    ██████╔╝   ██║               █
-█    ╚══════╝╚═╝  ╚═╝╚═╝╚═════╝     ╚═════╝    ╚═╝               █
-█                                                                  █
-█         [ AI Solutionist | Vibe Coder | AI Automation Eng ]      █
-████████████████████████████████████████████████████████████████████
-```
+## about
+
+AI Engineer & Vibe Coder from Meerut, India.
+Small, sharp tools over big vague ideas.
+
+Build fast, test on real users, and kill what doesn't work. Right now that's:
+- **[Algorithmic-Trading-Mark1](https://github.com/ZaidBuilds/Algorithmic-Trading-Mark1)** — a production AI trading bot with 10+ strategies, LLM market reasoning, and Telegram remote control.
+- **[Hey-Jarvis](https://github.com/ZaidBuilds/Hey-Jarvis)** — autonomous AI personal assistant.
+
+Also deep into: field workforce GPS tracking, civic tech platforms, and AI campus assistants.
 
 ---
 
-## `zaidbuilds = $ ./about`
+## stack
 
-```bash
-$ cat profile.json
-{
-  "name"        :  "Mohd Zaid",
-  "handle"      :  "@ZaidBuilds",
-  "role"        :  "AI Solutionist | Vibe Coder | AI Automation Engineer",
-  "location"    :  "India 🇮🇳",
-  "building"    :  [
-                     "Autonomous AI bots 🤖",
-                     "High-converting portfolios 💼",
-                     "Custom business scaling pipelines 📈"
-                   ],
-  "currently"   :  "Shipping GrabGrant — AI scholarship matcher 🎓",
-  "philosophy"  :  "Ship fast. Break things. Learn faster. 🚀",
-  "status"      :  "✅ Open to collabs & cool ideas"
-}
-```
+`python` · `typescript` · `javascript` · `kotlin` · `react` · `next.js` · `three.js` · `fastapi` · `supabase` · `postgres` · `docker` · `git` · `linux`
 
 ---
 
-## `zaidbuilds = $ ./skills.sh`
+## projects
 
-```bash
-$ ./skills.sh --verbose
-[✔] Loading skill modules...
-```
+**[Algorithmic-Trading-Mark1](https://github.com/ZaidBuilds/Algorithmic-Trading-Mark1)** · `python`
+Production AI trading bot. 10+ strategies with LLM market reasoning, news sentiment analysis,
+Telegram remote control. Alpaca & Binance with real-time Sharpe, Drawdown metrics and SQLite persistence.
 
-**`[Languages]`**
+**[fieldforce-hub](https://github.com/ZaidBuilds/fieldforce-hub)** · `typescript, react`
+Real-time field force management & GPS agent tracking platform.
+Interactive Leaflet mapping, Supabase backend, drag-and-drop task boards, automated PDF reporting.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/Dart-0D1117?style=for-the-badge&logo=dart&logoColor=0175C2" />
-  <img src="https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF" />
-</p>
+**[PinHissab](https://github.com/ZaidBuilds/PinHissab)** · `typescript, react`
+Local-first financial ledger running WebAssembly PostgreSQL in the browser.
+TanStack Router, Better-Auth, Zustand state management, Recharts analytics.
 
-**`[AI & Agents]`**
+**[ronak-creations](https://github.com/ZaidBuilds/ronak-creations)** · `typescript, next.js, three.js`
+Premium e-commerce gift shop with interactive 3D product scenes.
+Three.js canvas, Framer Motion, Tailwind CSS, Docker containerized.
 
-<p>
-  <img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=1C3C3C" />
-  <img src="https://img.shields.io/badge/CrewAI-0D1117?style=for-the-badge&logo=robot&logoColor=39FF14" />
-  <img src="https://img.shields.io/badge/OpenAI-0D1117?style=for-the-badge&logo=openai&logoColor=412991" />
-  <img src="https://img.shields.io/badge/Speech_Recognition-0D1117?style=for-the-badge&logo=google&logoColor=4285F4" />
-</p>
+**[subharti-ai-assistant](https://github.com/ZaidBuilds/subharti-ai-assistant)** · `typescript, react`
+Enterprise AI campus assistant with RAG knowledge base.
+Full Docker infrastructure, vector search, React dashboard.
 
-**`[Frontend]`**
+**[JantaX](https://github.com/ZaidBuilds/JantaX)** · `typescript, react, node`
+Civic platform bridging citizens and government agencies.
+Prisma ORM, PostgreSQL, role-based access, real-time complaint tracking.
 
-<p>
-  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Flutter-0D1117?style=for-the-badge&logo=flutter&logoColor=02569B" />
-  <img src="https://img.shields.io/badge/Three.js-0D1117?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/TailwindCSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
-</p>
+**[GrabGrant](https://github.com/ZaidBuilds/GrabGrant)** · `typescript, react`
+AI-powered grant discovery and application management SaaS.
+Supabase backend, Netlify deployment, intelligent matching engine.
 
-**`[Backend & Database]`**
+**[Apex-Scaling-Agency](https://github.com/ZaidBuilds/Apex-Scaling-Agency)** · `typescript, next.js`
+Agency portal with Spline 3D scenes and GSAP scroll-driven animations.
+Next.js 16, React 19, Zod form validation, Resend email integration.
 
-<p>
-  <img src="https://img.shields.io/badge/Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E" />
-  <img src="https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=003B57" />
-</p>
-
-**`[Automation]`**
-
-<p>
-  <img src="https://img.shields.io/badge/Selenium-0D1117?style=for-the-badge&logo=selenium&logoColor=43B02A" />
-  <img src="https://img.shields.io/badge/Playwright-0D1117?style=for-the-badge&logo=playwright&logoColor=2EAD33" />
-  <img src="https://img.shields.io/badge/Scrapy-0D1117?style=for-the-badge&logo=python&logoColor=60A839" />
-</p>
-
-```bash
-$ echo "All skill modules loaded successfully ✔"
-> All skill modules loaded successfully ✔
-```
+**[ZaidBuilds-3D-Portfolio](https://github.com/ZaidBuilds/ZaidBuilds-3D-Portfolio-Website)** · `typescript, three.js`
+Interactive 3D developer portfolio with animated character models.
+GSAP SplitText, particle systems, responsive canvas rendering.
 
 ---
 
-## `zaidbuilds = $ ./projects`
-
-```bash
-$ ls -la ~/active-projects/
-```
-
-| Project | Description | Stack |
-|---|---|---|
-| 🎓 [**GrabGrant**](https://github.com/ZaidBuilds/GrabGrant) | Scholarship & opportunity matching engine for Indian students | AI · Python · Next.js |
-
-```bash
-$ echo "More projects shipping soon... 👀"
-> More projects shipping soon... 👀
-```
-
----
-
-## `zaidbuilds = $ ./contributions.sh`
+## stats
 
 <div align="center">
+
+<table>
+<tr>
+<td>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=ZaidBuilds&theme=chartreuse-dark&hide_border=true&background=0D1117&ring=39FF14&fire=FF6C37&currStreakLabel=39FF14&sideLabels=FFFFFF" />
+</td>
+<td>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZaidBuilds&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=FFFFFF&langs_count=8" />
+</td>
+</tr>
+</table>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZaidBuilds&bg_color=0D1117&color=39FF14&line=39FF14&point=FFFFFF&area=true&hide_border=true&area_color=39FF1420" alt="Contribution Graph" />
 
@@ -138,63 +118,12 @@ $ echo "More projects shipping soon... 👀"
 
 ---
 
-## `zaidbuilds = $ ./stats`
-
 <div align="center">
-
-<table>
-<tr>
-<td>
-<img src="https://github-readme-stats.vercel.app/api?username=ZaidBuilds&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=FFFFFF&count_private=true" />
-</td>
-<td>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=ZaidBuilds&theme=chartreuse-dark&hide_border=true&background=0D1117&ring=39FF14&fire=FF6C37&currStreakLabel=39FF14&sideLabels=FFFFFF" />
-</td>
-</tr>
-</table>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZaidBuilds&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=FFFFFF&langs_count=8" />
-
-</div>
-
----
-
-## `zaidbuilds = $ ./connect`
-
-```bash
-$ cat links.txt
-```
-
-<p align="center">
-  <a href="https://github.com/ZaidBuilds">
-    <img src="https://img.shields.io/badge/GitHub-ZaidBuilds-0D1117?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=161B22&color=39FF14" />
-  </a>
-</p>
-
-```bash
-$ echo "Connection established. Let's build something legendary 🔥"
-> Connection established. Let's build something legendary 🔥
-```
-
----
-
-<div align="center">
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║   "Any sufficiently advanced technology is                   ║
-║    indistinguishable from magic."  — Arthur C. Clarke        ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-<br/>
 
 <img src="https://komarev.com/ghpvc/?username=ZaidBuilds&style=for-the-badge&color=39FF14&labelColor=0D1117&label=PROFILE+VIEWS" />
 
 <br/><br/>
 
-<sub>⚡ Made by <a href="https://github.com/ZaidBuilds">ZaidBuilds</a> | Powered by ☕ + AI | <code>exit 0</code></sub>
+<sub>⚡ <a href="https://github.com/ZaidBuilds">ZaidBuilds</a> · ship fast, break things, learn faster · <code>exit 0</code></sub>
 
 </div>
